@@ -1,0 +1,234 @@
+/* =========================================================
+   AquaEx — Biyolüminesans Resif & Akvaryum Tema Stilleri
+   ========================================================= */
+
+:root,
+[data-theme="reef"] {
+    --bg-gradient: radial-gradient(circle at 15% 10%, #0d3b4c 0%, #061c28 45%, #041018 100%);
+    --panel-bg: rgba(9, 32, 46, 0.72);
+    --card-bg: linear-gradient(160deg, rgba(13, 46, 66, 0.85) 0%, rgba(7, 25, 37, 0.92) 100%);
+    --card-border: rgba(56, 189, 248, 0.22);
+    --card-hover-border: rgba(52, 211, 153, 0.65);
+    --card-glow: rgba(6, 182, 212, 0.22);
+    --modal-bg: linear-gradient(165deg, #0b293b 0%, #061824 100%);
+    --modal-border: rgba(56, 189, 248, 0.28);
+    --nav-bg: rgba(5, 22, 33, 0.88);
+    --scroll-track: #041018;
+    --scroll-thumb: #155e75;
+    --accent-primary: #22d3ee;
+    --accent-secondary: #34d399;
+    --hero-bg: linear-gradient(125deg, #093547 0%, #0b4a54 48%, #07293b 100%);
+}
+
+[data-theme="ocean"] {
+    --bg-gradient: radial-gradient(circle at 80% 10%, #172554 0%, #091534 45%, #04091a 100%);
+    --panel-bg: rgba(12, 26, 62, 0.75);
+    --card-bg: linear-gradient(160deg, rgba(18, 38, 86, 0.85) 0%, rgba(9, 20, 48, 0.94) 100%);
+    --card-border: rgba(96, 165, 250, 0.25);
+    --card-hover-border: rgba(129, 140, 248, 0.7);
+    --card-glow: rgba(59, 130, 246, 0.25);
+    --modal-bg: linear-gradient(165deg, #112250 0%, #07122c 100%);
+    --modal-border: rgba(96, 165, 250, 0.32);
+    --nav-bg: rgba(7, 16, 40, 0.9);
+    --scroll-track: #04091a;
+    --scroll-thumb: #2563eb;
+    --accent-primary: #60a5fa;
+    --accent-secondary: #38bdf8;
+    --hero-bg: linear-gradient(125deg, #1e3a8a 0%, #1d4ed8 48%, #0f172a 100%);
+}
+
+[data-theme="coral"] {
+    --bg-gradient: radial-gradient(circle at 20% 12%, #3b142c 0%, #1b0f26 48%, #0b0917 100%);
+    --panel-bg: rgba(34, 18, 48, 0.76);
+    --card-bg: linear-gradient(160deg, rgba(52, 24, 68, 0.85) 0%, rgba(22, 13, 36, 0.94) 100%);
+    --card-border: rgba(251, 113, 133, 0.26);
+    --card-hover-border: rgba(251, 191, 36, 0.65);
+    --card-glow: rgba(244, 63, 94, 0.22);
+    --modal-bg: linear-gradient(165deg, #33183f 0%, #170c24 100%);
+    --modal-border: rgba(251, 113, 133, 0.34);
+    --nav-bg: rgba(22, 10, 32, 0.9);
+    --scroll-track: #0b0917;
+    --scroll-thumb: #be123c;
+    --accent-primary: #fb7185;
+    --accent-secondary: #fbbf24;
+    --hero-bg: linear-gradient(125deg, #4c1d3d 0%, #701a45 48%, #1e1233 100%);
+}
+
+html, body {
+    overflow-x: clip;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: var(--bg-gradient);
+    background-attachment: fixed;
+    color: #f1f5f9;
+}
+
+.font-mono {
+    font-family: 'JetBrains Mono', monospace;
+}
+
+input[type="range"] {
+    accent-color: var(--accent-primary);
+}
+
+/* Özel Scrollbar */
+::-webkit-scrollbar { width: 7px; height: 7px; }
+::-webkit-scrollbar-track { background: var(--scroll-track); }
+::-webkit-scrollbar-thumb { background: var(--scroll-thumb); border-radius: 99px; }
+
+/* Cam Efektleri (Glassmorphism) */
+.nav-glass {
+    background: var(--nav-bg);
+    backdrop-filter: blur(14px);
+}
+
+.panel-glass {
+    background: var(--panel-bg);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+}
+
+.modal-card {
+    background: var(--modal-bg);
+    border: 1px solid var(--modal-border);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+}
+
+.modal-bg {
+    background: rgba(2, 10, 17, 0.82);
+    backdrop-filter: blur(8px);
+}
+
+.input-glass {
+    background: rgba(3, 15, 24, 0.68);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input-glass:focus {
+    border-color: var(--accent-primary);
+    box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.15);
+    outline: none;
+}
+
+.input-glass option {
+    background-color: #071e2c;
+    color: #f8fafc;
+}
+
+.btn-glass {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.btn-glass:hover {
+    background: rgba(255, 255, 255, 0.12);
+    border-color: var(--accent-primary);
+}
+
+.brand-badge {
+    background: linear-gradient(135deg, #06b6d4 0%, #10b981 100%);
+}
+
+.btn-primary-glow {
+    background: linear-gradient(135deg, #22d3ee 0%, #34d399 100%);
+    box-shadow: 0 6px 20px rgba(52, 211, 153, 0.3);
+}
+
+.btn-primary-glow:hover {
+    filter: brightness(1.08);
+    transform: translateY(-1px);
+}
+
+.admin-banner-bg {
+    background: linear-gradient(115deg, rgba(120, 53, 15, 0.65) 0%, rgba(88, 28, 135, 0.65) 55%, rgba(15, 23, 42, 0.85) 100%);
+    border: 1px solid rgba(251, 191, 36, 0.4);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.32);
+}
+
+.hobici-banner-bg {
+    background: linear-gradient(115deg, rgba(8, 51, 68, 0.68) 0%, rgba(6, 78, 59, 0.55) 100%);
+    border: 1px solid rgba(52, 211, 153, 0.32);
+}
+
+/* İlan Kartları */
+.card-surface {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-surface:hover {
+    border-color: var(--card-hover-border);
+    transform: translateY(-4px);
+    box-shadow: 0 16px 36px var(--card-glow);
+}
+
+/* Canlı Su Altı Banner & Animasyonlar */
+.hero-aquarium {
+    background: var(--hero-bg);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16), 0 14px 36px rgba(0, 0, 0, 0.32);
+}
+
+.stat-pill {
+    background: rgba(3, 16, 26, 0.52);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(8px);
+}
+
+.light-rays {
+    position: absolute;
+    inset: -30% -10% 0 -10%;
+    background: repeating-linear-gradient(
+        112deg,
+        rgba(103, 232, 249, 0.08) 0px,
+        rgba(103, 232, 249, 0.08) 28px,
+        transparent 28px,
+        transparent 85px
+    );
+    animation: rayShift 11s ease-in-out infinite alternate;
+    pointer-events: none;
+}
+
+@keyframes rayShift {
+    0% { transform: translateX(-18px) skewX(-4deg); opacity: 0.55; }
+    100% { transform: translateX(18px) skewX(4deg); opacity: 0.95; }
+}
+
+.bubble {
+    position: absolute;
+    bottom: -16px;
+    border-radius: 9999px;
+    background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.65), rgba(34, 211, 238, 0.12));
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    pointer-events: none;
+    animation: bubbleRise 7s infinite ease-in;
+}
+
+.b1 { width: 10px; height: 10px; left: 18%; animation-delay: 0s; }
+.b2 { width: 14px; height: 14px; left: 54%; animation-delay: 2.3s; }
+.b3 { width: 8px; height: 8px; left: 82%; animation-delay: 4.1s; }
+
+@keyframes bubbleRise {
+    0% { transform: translateY(0) scale(0.85); opacity: 0; }
+    20% { opacity: 0.75; }
+    100% { transform: translateY(-165px) scale(1.25); opacity: 0; }
+}
+
+/* Mobil ince ayarlar */
+@media (max-width: 420px) {
+    .hero-aquarium {
+        padding: 1rem;
+    }
+    .stat-pill {
+        padding: 0.5rem 0.4rem;
+    }
+}
+@media (max-width: 480px) {
+    header .brand-badge + div span + span,
+    #user-role-badge { display: none; }
+    header button { padding-left: 0.55rem; padding-right: 0.55rem; }
+}
