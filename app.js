@@ -620,7 +620,7 @@ function initApp() {
 
     setTheme(safeGetStorage(STORAGE_KEYS.theme) || "reef");
 
-    customPhotosObj = loadJson(STORAGE_KEYS.photos, {});
+    customPhotosObj = { ...(window.DEFAULT_PHOTOS || {}), ...loadJson(STORAGE_KEYS.photos, {}) };
     favoriteIds = loadJson(STORAGE_KEYS.favorites, []);
     if (!Array.isArray(favoriteIds)) favoriteIds = [];
 
